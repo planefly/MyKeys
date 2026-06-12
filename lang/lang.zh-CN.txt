@@ -1,0 +1,11 @@
+[Auto Start] 开机自启
+[Create a new F* folder (e.g., F1) in the folder where the software is located, drag the shortcuts of other software (e.g., Word.lnk) into this folder, and press F*+W (e.g., F1+W) to open the Word software. Pressing F*+Enter (e.g., F1+Enter) will open the F* folder (e.g., F1 folder) in the software directory.] 在软件所在文件夹下新建 F*（例如 F1）文件夹，将其它软件的快捷方式（例如 Word.lnk）拖入该文件夹下，按 F*+W（例如 F1+W）即可打开 Word 软件。使用 F*+回车键（例如 F1+回车键）可以打开软件所在文件夹下的 F* 文件夹（例如 F1文件夹）。
+[Exit] 退出
+[For more information, please visit: https://github.com/planefly] 更多信息请访问：https://github.com/planefly
+[Help] 帮助
+[Pause (Running...)] 暂停 (运行中...)
+[Pause] 暂停
+[Resume] 继续
+[Running (Paused)] 运行 (已暂停)
+[HotKeys] 快捷键
+[Usage:] 使用方法：
